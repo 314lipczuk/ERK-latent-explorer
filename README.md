@@ -16,7 +16,7 @@ Since the meeting I attempted one more architectural change in the `trajectory_v
 |------|-------------|
 | `trajectory_vae.py` | LSTM-based trajectory VAE |
 | `seq2seq_vae.py` | Per-timestep latent VAE |
-| `latent_ode_vae.py` | Latent ODE VAE (Rubanova et al. 2019) — slowest, integrates a learned ODE |
+| `latent_ode_vae.py` | uncommitted, work in progress; Based on Latent ODE VAE (Rubanova et al. 2019) |
 | `generate_dataset.py` | Generate the synthetic ERK dataset (outputs `synthetic_erk_dataset.parquet`) |
 | `EGFR_cascade_model.py` | EGFR cascade ODE model used by the dataset generator |
 
